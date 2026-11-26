@@ -1,5 +1,5 @@
-gcc12
+gcc13
 gmake
 nginx
 coreutils
-ruby32
+ruby34
